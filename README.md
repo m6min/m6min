@@ -3,16 +3,11 @@
   "name": "Mümin",
   "role": "Computer Engineering Student",
   "location": "Istanbul, TR",
-  "focus": ["Backend Systems", "Applied AI / RAG"],
-  "stack": {
-    "core": ["Python", "FastAPI", "PostgreSQL", "Redis"],
-    "ml_ai": ["ONNX Runtime", "pgvector", "scikit-learn"],
-    "infra": ["Docker", "GitHub Actions", "Locust", "pytest"]
-  }
+  "focus": ["Backend Systems", "Applied AI / RAG"]
 }
 ```
 
-### Selected Projects
+
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
@@ -27,5 +22,6 @@
 
 ---
 
-hmu on linkedin for projects
+hmu on [linkedin](https://www.linkedin.com/in/mumin-flz/) for projects
+
 [LeetCode](https://leetcode.com/u/m6min/)
