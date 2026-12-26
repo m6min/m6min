@@ -16,7 +16,7 @@
 | **[api-reliability-demo](https://github.com/m6min/api-reliability-demo)** | Redis cache-aside & atomic Lua rate limiting — Locust load test: **96 → 258 RPS**, P95 **600 → 230ms** | `FastAPI` `Redis` `Locust` |
 | **[review-intelligence](https://github.com/m6min/review-intelligence)** | Async Trendyol review scraping & LLM summarization pipeline with 30-day caching | `FastAPI` `Playwright` `MongoDB` |
 
-### Recently Updated
+### recently updated
 <!-- RECENT:START -->
 <!-- RECENT:END -->
 
