@@ -4,7 +4,7 @@ import re
 import urllib.request
 
 USERNAME = "m6min"
-LIMIT = 4
+LIMIT = 3
 README_PATH = "README.md"
 
 
@@ -27,7 +27,6 @@ def fetch_recent_repos():
         if not r.get("fork")
         and not r.get("archived")
         and r.get("name", "").lower() != USERNAME.lower()
-        and "showcase" in (r.get("topics") or [])
     ]
     return filtered[:LIMIT]
 
