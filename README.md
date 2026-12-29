@@ -26,6 +26,4 @@
 
 ---
 
-hmu on [linkedin](https://www.linkedin.com/in/mumin-flz/) for projects
-
-[LeetCode](https://leetcode.com/u/m6min/)
+hmu on [linkedin](https://www.linkedin.com/in/mumin-flz/)
