@@ -18,7 +18,7 @@
 
 ### recently updated
 <!-- RECENT:START -->
-- `2026-12-27` · **[semhit](https://github.com/m6min/semhit)** — Semantic cache for RAG pipelines with pgvector, constraint guards, and shadow mode ( On process)
+- `2026-12-29` · **[semhit](https://github.com/m6min/semhit)** — Semantic cache for RAG pipelines with pgvector, constraint guards, and shadow mode ( On process)
 - `2026-12-26` · **[design-assistant](https://github.com/m6min/design-assistant)** — RAG-powered HTML/CSS generator using hybrid search (PostgreSQL FTS + pgvector) over curated design guidelines.
 - `2026-12-25` · **[filmkutusu](https://github.com/m6min/filmkutusu)** — assignment
 <!-- RECENT:END -->
