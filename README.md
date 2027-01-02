@@ -18,8 +18,8 @@
 
 ### recently updated
 <!-- RECENT:START -->
+- `2027-01-01` · **[semhit](https://github.com/m6min/semhit)** — Semantic cache for RAG pipelines with pgvector, constraint guards, and shadow mode ( On process)
 - `2026-12-30` · **[api-reliability-demo](https://github.com/m6min/api-reliability-demo)** — Watching Redis caching / rate limiting with FastAPI and Locust
-- `2026-12-29` · **[semhit](https://github.com/m6min/semhit)** — Semantic cache for RAG pipelines with pgvector, constraint guards, and shadow mode ( On process)
 - `2026-12-26` · **[design-assistant](https://github.com/m6min/design-assistant)** — RAG-powered HTML/CSS generator using hybrid search (PostgreSQL FTS + pgvector) over curated design guidelines.
 <!-- RECENT:END -->
 
